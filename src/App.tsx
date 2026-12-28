@@ -84,7 +84,7 @@ export default function App() {
             onClick={() => setActiveTab('dashboard')}
             className="whitespace-nowrap shrink-0 text-base font-semibold tracking-tight text-slate-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 dark:text-slate-50"
           >
-            Helios Local
+            Solar Watch
           </button>
 
           {/* Zone 2: Clean single-line navigation links */}
