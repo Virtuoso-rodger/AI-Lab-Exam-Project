@@ -1,0 +1,6 @@
+{
+  "name": "Helios Local",
+  "description": "Local-first 6kW hybrid solar inverter monitoring dashboard with 5-10s real-time polling, live power-flow diagram, time-series charts, stale-data detection, exponential-backoff reconnection, pluggable read-only data adapters, and Kotlin Jetpack Compose blueprint code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
